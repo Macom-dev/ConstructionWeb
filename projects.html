@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Construction Masters</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root { --primary: #1aaeb8; --dark: #2c3e50; --text-grey: #7f8c8d; --white: #ffffff; }
+        html { scroll-behavior: smooth; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: var(--white); color: var(--dark); overflow-x: hidden; width: 100%; }
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; position: relative; z-index: 10; }
+
+        /* NAVBAR MOBILE BOTTOM */
+        nav { padding: 30px 0; display: flex; justify-content: space-between; align-items: center; position: relative; z-index: 99999; }
+        .logo { font-size: 24px; font-weight: 700; color: var(--primary); text-transform: uppercase; cursor: pointer; }
+        .nav-links { display: flex; gap: 30px; }
+        .nav-links a { font-weight: 600; color: var(--dark); transition: 0.3s; font-size: 16px; display: flex; align-items: center; gap: 8px; }
+        .nav-links a i { display: none; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+
+        .page-header { 
+            padding: 180px 0 150px; 
+            background: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80'); 
+            background-size: cover; 
+            background-position: center; 
+            text-align: center; 
+            border-radius: 0 0 50px 50px; 
+            margin-bottom: 60px; 
+        }
+        .page-header h1 { color: white; font-size: 4rem; margin-bottom: 20px; text-shadow: 2px 2px 10px rgba(0,0,0,0.8); }
+        .page-header p { color: white; font-size: 1.2rem; text-shadow: 1px 1px 5px rgba(0,0,0,0.8); margin: 0 auto; max-width: 800px; }
+        
+        .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding-bottom: 80px; }
+        .project-card { border-radius: 15px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.05); transition: 0.3s; cursor: pointer; }
+        .project-card:hover { transform: translateY(-10px); box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .project-img { width: 100%; height: 250px; object-fit: cover; }
+        .project-info { padding: 20px; }
+        .tag { color: var(--primary); font-size: 12px; font-weight: 700; text-transform: uppercase; }
+
+        /* Footer */
+        footer { background-color: var(--white); padding: 80px 0 30px; border-top: 1px solid #eee; margin-top: 50px; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; }
+        .footer-col h4 { margin-bottom: 20px; color: var(--dark); }
+        .footer-col ul li { margin-bottom: 12px; }
+        .social-icons a { display: inline-block; width: 40px; height: 40px; background: #eee; color: var(--dark); text-align: center; line-height: 40px; border-radius: 10px; margin-right: 10px; transition: 0.3s; }
+        .social-icons a:hover { background: var(--primary); color: white; }
+        .subscribe-box { margin-top: 20px; display: flex; gap: 10px; }
+        .form-control { padding: 18px; border: 1px solid #eee; border-radius: 12px; background: #fcfcfc; outline: none; }
+        .form-control:focus { border-color: var(--primary); }
+        .btn { padding: 15px 40px; border-radius: 50px; font-weight: 600; cursor: pointer; transition: 0.3s; border: 2px solid transparent; font-size: 1rem; display: inline-block; text-align: center; }
+        .btn-primary { background-color: var(--primary); color: var(--white); box-shadow: 0 10px 25px rgba(26, 174, 184, 0.4); border: none; }
+        .btn-primary:hover { background-color: #158c94; transform: translateY(-3px); }
+
+        /* Floating Buttons */
+        .floating-container { position: fixed; bottom: 30px; right: 30px; display: flex; flex-direction: column; gap: 15px; z-index: 9999; }
+        .float-btn { width: 55px; height: 55px; border-radius: 50%; display: flex; justify-content: center; align-items: center; color: white; font-size: 26px; cursor: pointer; box-shadow: 0 5px 15px rgba(0,0,0,0.2); transition: 0.3s; }
+        .float-btn:hover { transform: translateY(-5px); }
+        .up-btn { background-color: var(--primary); opacity: 0; visibility: hidden; }
+        .wa-btn { background-color: #25D366; }
+        .up-btn.show { opacity: 1; visibility: visible; }
+
+        @media (max-width: 768px) {
+            nav { justify-content: center; padding: 15px 0; background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+            .logo { font-size: 20px; }
+            .nav-links { position: fixed; bottom: 0; left: 0; width: 100%; background: white; padding: 10px 0; gap: 0; justify-content: space-around; box-shadow: 0 -2px 15px rgba(0,0,0,0.1); z-index: 999999; }
+            .nav-links a { flex-direction: column; font-size: 10px; color: var(--text-grey); }
+            .nav-links a i { display: block; font-size: 20px; margin-bottom: 4px; }
+            .nav-links a.active { color: var(--primary); }
+            
+            .page-header { padding: 100px 20px 60px; }
+            .page-header h1 { font-size: 2rem; }
+            .project-grid { grid-template-columns: 1fr; }
+            body { padding-bottom: 70px; }
+            .footer-grid { grid-template-columns: 1fr; text-align: center; gap: 40px; }
+            .subscribe-box { justify-content: center; }
+            .floating-container { bottom: 80px; right: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <div class="logo" onclick="window.location.href='index.html'">CONSTRUCTION</div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="explore.html"><i class="fas fa-compass"></i> Explore</a></li>
+                <li><a href="services.html"><i class="fas fa-tools"></i> Services</a></li>
+                <li><a href="projects.html" class="active"><i class="fas fa-building"></i> Project</a></li>
+                <li><a href="blog.html"><i class="fas fa-newspaper"></i> Blog</a></li>
+                <li><a href="contact.html"><i class="fab fa-whatsapp"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Our Projects</h1>
+            <p>Portofolio kebanggaan kami.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="project-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="project-img">
+                <div class="project-info">
+                    <span class="tag">Commercial</span>
+                    <h3>Skyline Tower, Jakarta</h3>
+                    <p style="color: #7f8c8d; font-size: 0.95rem; margin-top: 5px;">Gedung perkantoran 45 lantai dengan sertifikasi Green Building Platinum. Dilengkapi dengan sistem manajemen energi pintar yang menghemat hingga 30% konsumsi listrik tahunan, menjadi ikon baru di pusat bisnis.</p>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="project-img">
+                <div class="project-info">
+                    <span class="tag">Residential</span>
+                    <h3>Green Villa, Bali</h3>
+                    <p style="color: #7f8c8d; font-size: 0.95rem; margin-top: 5px;">Kompleks hunian privat yang memadukan arsitektur tropis modern dengan alam sekitar. Material lokal seperti batu paras dan kayu ulin digunakan untuk menjaga keaslian nuansa Bali namun tetap mewah.</p>
+                </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="project-img">
+                <div class="project-info">
+                    <span class="tag">Infrastructure</span>
+                    <h3>Jembatan Merah Putih</h3>
+                    <p style="color: #7f8c8d; font-size: 0.95rem; margin-top: 5px;">Jembatan bentang panjang penghubung antar pulau dengan konstruksi tahan gempa dan korosi air laut. Mempercepat mobilitas logistik dan ekonomi antar wilayah hingga 50% lebih efisien.</p>
+                </div>
+            </div>
+            <!-- Project 4 -->
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1574958269340-fa927503f3dd?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="project-img">
+                <div class="project-info">
+                    <span class="tag">Industrial</span>
+                    <h3>Logistics Warehouse Cikarang</h3>
+                    <p style="color: #7f8c8d; font-size: 0.95rem; margin-top: 5px;">Gudang logistik modern seluas 20.000 m2 dengan struktur baja bentang lebar tanpa tiang tengah, memungkinkan manuver alat berat yang maksimal serta lantai beton heavy-duty.</p>
+                </div>
+            </div>
+            <!-- Project 5 -->
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="project-img">
+                <div class="project-info">
+                    <span class="tag">Commercial</span>
+                    <h3>The Hive Co-Working</h3>
+                    <p style="color: #7f8c8d; font-size: 0.95rem; margin-top: 5px;">Renovasi gedung tua menjadi ruang kerja kolaboratif yang vibrant. Mempertahankan struktur asli namun menambahkan elemen industrial modern dan area hijau indoor untuk kenyamanan pengguna.</p>
+                </div>
+            </div>
+            <!-- Project 6 -->
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="project-img">
+                <div class="project-info">
+                    <span class="tag">Residential</span>
+                    <h3>Modern Minimalist House</h3>
+                    <p style="color: #7f8c8d; font-size: 0.95rem; margin-top: 5px;">Rumah tinggal 3 lantai di Surabaya dengan konsep split-level dan taman gantung (vertical garden). Solusi cerdas untuk lahan terbatas di perkotaan.</p>
+                </div>
+            </div>
+             <!-- Project 7 (New) -->
+             <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1577495508048-b635879837f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="project-img">
+                <div class="project-info">
+                    <span class="tag">Industrial</span>
+                    <h3>Solar Panel Plant</h3>
+                    <p style="color: #7f8c8d; font-size: 0.95rem; margin-top: 5px;">Pembangunan pabrik perakitan panel surya dengan standar ISO 14001. Menggunakan atap skylight untuk pencahayaan alami dan sistem ventilasi silang.</p>
+                </div>
+            </div>
+             <!-- Project 8 (New) -->
+             <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="project-img">
+                <div class="project-info">
+                    <span class="tag">Public</span>
+                    <h3>City Library Center</h3>
+                    <p style="color: #7f8c8d; font-size: 0.95rem; margin-top: 5px;">Perpustakaan kota dengan desain futuristik yang ramah anak dan disabilitas. Memiliki auditorium teater dan ruang baca digital yang canggih.</p>
+                </div>
+            </div>
+             <!-- Project 9 (New) -->
+             <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1466096115517-bceecbfb6fde?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="project-img">
+                <div class="project-info">
+                    <span class="tag">Infrastructure</span>
+                    <h3>Dam Construction Project</h3>
+                    <p style="color: #7f8c8d; font-size: 0.95rem; margin-top: 5px;">Proyek bendungan multifungsi untuk irigasi pertanian 500 hektar dan pembangkit listrik mikro hidro, mendukung ketahanan pangan lokal.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Call to Action Section -->
+    <section style="background-color: #f8fbff; padding: 80px 0; text-align: center; margin-top: 50px;">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; margin-bottom: 20px; color: var(--dark);">Punya Proyek Impian?</h2>
+            <p style="color: var(--text-grey); margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Kami siap membantu mewujudkan visi Anda menjadi kenyataan dengan standar konstruksi terbaik. Hubungi kami untuk konsultasi gratis.
+            </p>
+            <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+                <a href="https://wa.me/6285000000000" target="_blank" class="btn btn-primary" style="background-color: var(--primary); color: white; padding: 15px 30px; border-radius: 50px; text-decoration: none; font-weight: 600;">
+                    <i class="fab fa-whatsapp"></i> Hubungi Kami
+                </a>
+                <a href="contact.html" class="btn" style="background: white; border: 1px solid #ddd; color: var(--dark); padding: 15px 30px; border-radius: 50px; text-decoration: none; font-weight: 600;">
+                    Minta Penawaran
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <h2>CONSTRUCTION</h2>
+                    <p style="line-height:1.6; color:var(--text-grey); margin-bottom:15px;">Membangun masa depan dengan inovasi dan kualitas terpercaya.</p>
+                    <p style="font-weight:600;">Subscribe to Our Newsletter</p>
+                    <div class="subscribe-box">
+                        <input type="email" placeholder="Enter your mail" class="form-control">
+                        <button class="btn btn-primary"><i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Our Agents</a></li>
+                        <li><a href="#">Member Stories</a></li>
+                        <li><a href="#">Video</a></li>
+                        <li><a href="#">Free Trial</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">Partnerships</a></li>
+                        <li><a href="#">Terms of use</a></li>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Sitemap</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Get in touch</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; color: var(--text-grey); font-size: 13px; margin-top: 40px; border-top:1px solid #eee; padding-top:20px;">
+                Copyright construction.com, All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <div class="floating-container">
+        <div onclick="scrollToTop()" class="float-btn up-btn" id="upBtn">
+            <i class="fas fa-arrow-up"></i>
+        </div>
+        <a href="https://wa.me/6285000000000" target="_blank" class="float-btn wa-btn">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script>
+        function scrollToTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+        window.addEventListener('scroll', function() {
+            var upBtn = document.getElementById('upBtn');
+            if (window.scrollY > 300) { upBtn.classList.add('show'); } else { upBtn.classList.remove('show'); }
+        });
+    </script>
+</body>
+</html>

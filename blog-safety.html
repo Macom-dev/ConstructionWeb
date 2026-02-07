@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keamanan Kerja Proyek: Panduan Lengkap K3 Konstruksi - Construction Masters</title>
+    <meta name="description" content="Kupas tuntas standar K3 Konstruksi, jenis APD wajib, dan strategi menciptakan budaya Zero Accident di lokasi proyek.">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root { --primary: #1aaeb8; --dark: #2c3e50; --text-grey: #555; --bg-light: #f9f9f9; --white: #ffffff; }
+        html { scroll-behavior: smooth; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: var(--white); color: var(--text-grey); line-height: 1.8; overflow-x: hidden; }
+        h1, h2, h3 { color: var(--dark); font-weight: 700; margin-bottom: 1rem; }
+        h1 { margin-bottom: 1.5rem; font-size: 2.5rem; }
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+        
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; position: relative; }
+        nav { padding: 20px 0; display: flex; justify-content: space-between; align-items: center; background: #fff; z-index: 100; position:relative; }
+        .logo { font-size: 24px; font-weight: 700; color: var(--primary); text-transform: uppercase; cursor:pointer;}
+        .nav-links { display: flex; gap: 30px; }
+        .nav-links a { font-weight: 600; color: var(--dark); font-size: 15px; }
+
+        .breadcrumb { padding: 15px 0; font-size: 0.9rem; color: #888; background: #e3f2fd; margin-bottom: 40px; border-bottom: 1px solid #bbdefb; }
+        .breadcrumb a { color: var(--primary); font-weight: 600; }
+        
+        .article-container { max-width: 850px; margin: 0 auto; }
+        .main-image { width: 100%; height: auto; border-radius: 12px; margin-bottom: 10px; display: block; }
+        .toc-box { background: #fff3cd; padding: 30px; border-radius: 12px; margin-bottom: 50px; border-left: 5px solid #ffc107; }
+        .toc-content ul { list-style: none; margin: 0; padding: 0; }
+        .toc-content li { margin-bottom: 8px; }
+        .toc-h3 { margin-left: 20px; font-size: 0.95rem; }
+        
+        .article-body { font-family: 'Lora', serif; font-size: 1.15rem; color: #333; }
+        .article-body p { margin-bottom: 1.8rem; text-align: justify; line-height: 1.9; }
+        .article-body h2 { font-family: 'Poppins', sans-serif; font-size: 1.8rem; margin-top: 3.5rem; padding-bottom: 10px; border-bottom: 2px solid #eee; color: #d32f2f; }
+        
+        .blockquote-danger { background: #ffebee; border-left: 5px solid #d32f2f; padding: 25px 30px; margin: 40px 0; font-style: italic; color: #b71c1c; font-size: 1.2rem; }
+        
+        .promo-wa { margin: 50px 0; position: relative; border-radius: 15px; overflow: hidden; display: block; border: 1px solid #d32f2f; }
+        
+        .faq-section { background: #fff; padding: 40px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.05); margin-top: 60px; border-top: 5px solid var(--primary); }
+        .faq-item { border-bottom: 1px solid #eee; padding-bottom: 15px; margin-bottom: 15px; }
+        .faq-a { display: none; margin-top: 15px; color: #555; } 
+        
+        .author-card { background: #eceff1; padding: 30px; border-radius: 15px; display: flex; gap: 20px; align-items: center; margin-top: 60px; }
+        .related-area { background: #fafafa; padding: 80px 0; margin-top: 80px; }
+        .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .r-card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .r-img { width: 100%; height: 220px; object-fit: cover; }
+        .r-body { padding: 25px; }
+        .float-nav { position: fixed; bottom: 30px; right: 30px; z-index: 999; display: flex; flex-direction: column; gap: 15px; }
+        .f-btn { width: 50px; height: 50px; background: var(--primary); color: white; border-radius: 50%; display: flex; justify-content: center; align-items: center; box-shadow: 0 5px 15px rgba(0,0,0,0.2); cursor: pointer; }
+        
+        .read-also-box { background: #e0f2f1; border-left: 4px solid #00695c; padding: 15px 20px; margin: 30px 0; font-family: 'Poppins', sans-serif; font-size: 0.95rem; border-radius: 4px; display: flex; align-items: center; gap: 10px; }
+        .read-also-box a { color: #004d40; font-weight: 700; text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <nav>
+            <div class="logo" onclick="window.location.href='index.html'">CONSTRUCTION</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="explore.html">Explore</a>
+                <a href="services.html">Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="blog.html" class="active">Blog</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </div>
+
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a> <span>/</span> <a href="blog.html">Blog</a> <span>/</span> Safety First
+        </div>
+    </div>
+
+    <div class="container article-container">
+        <h1>Keamanan Kerja Proyek: Panduan K3 Konstruksi untuk Mencapai Zero Accident</h1>
+        <div style="color:#999; margin-bottom:20px; font-size:0.9rem;">
+            <span><i class="far fa-user"></i> Ir. Joko Slamet (Ahli K3 Utama)</span> &nbsp;&nbsp;
+            <span><i class="far fa-clock"></i> 15 Menit Baca</span>
+        </div>
+
+        <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" alt="Pekerja Proyek Menggunakan APD Lengkap" class="main-image">
+        <p style="text-align:center; color:#888; font-size:0.9rem; margin-bottom:30px;">Penggunaan Alat Pelindung Diri (APD) lengkap adalah benteng terakhir keselamatan.</p>
+
+        <!-- Auto TOC -->
+        <div class="toc-box">
+            <div style="font-weight:700; cursor:pointer; color:#856404;" onclick="this.nextElementSibling.style.display=(this.nextElementSibling.style.display=='none'?'block':'none')">Daftar Isi K3 <i class="fas fa-chevron-down"></i></div>
+            <div class="toc-content" id="toc-list" style="margin-top:20px;"></div>
+        </div>
+
+        <div class="article-body">
+            <p>Industri konstruksi adalah salah satu sektor dengan risiko kecelakaan kerja tertinggi di dunia. Bayangkan bekerja di ketinggian ratusan meter, dikelilingi alat berat berton-ton, dan material berbahaya. Sedetik saja kelalaian terjadi, nyawa bisa melayang. Oleh karena itu, Keselamatan dan Kesehatan Kerja (K3) bukan sekadar aturan di atas kertas atau syarat administrasi tender, melainkan sebuah filosofi hidup yang harus mendarah daging dalam setiap nafas pekerja proyek.</p>
+            
+            <p>Artikel ini akan mengupas tuntas standar keamanan kerja proyek terbaru, mulai dari hierarki pengendalian risiko, jenis Alat Pelindung Diri (APD) yang wajib, hingga bagaimana membangun budaya <em>safety first</em> yang efektif di lapangan. Target kita bukan hanya meminimalkan kecelakaan, tapi mencapai <strong>Zero Accident</strong>.</p>
+
+            <h2 id="hierarki">1. Hierarki Pengendalian Risiko (HIRADC)</h2>
+            <p>Sebelum kita bicara soal helm dan sepatu, kita harus paham bahwa APD adalah langkah terakhir. Inilah urutan pengendalian risiko yang benar:</p>
+            <ul>
+                <li><strong>Eliminasi:</strong> Menghilangkan bahaya sepenuhnya. Contoh: Tidak menggunakan asbes karena karsinogenik.</li>
+                <li><strong>Substitusi:</strong> Mengganti alat/bahan berbahaya dengan yang lebih aman. Contoh: Menggunakan cat berbahan dasar air daripada solvent.</li>
+                <li><strong>Rekayasa Teknis:</strong> Memisahkan bahaya dari pekerja. Contoh: Memasang pagar pembatas (guardrail) pada pekerjaan tepian gedung agar pekerja tidah jatuh.</li>
+                <li><strong>Administrasi:</strong> Mengatur cara kerja. Contoh: Rotasi shift kerja untuk mengurangi, paparan kebisingan atau kelelahan, serta pemasangan rambu peringatan.</li>
+                <li><strong>APD (Alat Pelindung Diri):</strong> Jika semua di atas belum cukup, barulah pekerja "dibungkus" dengan pelindung.</li>
+            </ul>
+
+            <h2 id="apd-wajib">2. Alat Pelindung Diri (APD) Yang Tidak Boleh Ditawar</h2>
+            <p>Seringkali pekerja merasa risih atau kepanasan memakai APD. Namun, statistik membuktikan bahwa penggunaan APD yang benar mengurangi fatalitas kecelakaan hingga 70%. Berikut adalah "Armor" wajib seorang ksatria konstruksi:</p>
+
+            <h3 id="helm">Helm Keselamatan (Safety Helmet)</h3>
+            <p>Tidak sembarang helm, warnanya pun memiliki arti. Putih biasanya untuk manajer/insinyur, kuning untuk pekerja umum, biru untuk teknisi (listrik/ahli kayu), dan hijau untuk petugas K3/lingkungan. Helm melindungi kepala dari benda jatuh dan benturan keras.</p>
+
+            <h3 id="sepatu">Sepatu Safety (Safety Shoes)</h3>
+            <p>Dilengkapi dengan pelindung baja di ujung jari (steel toe cap) yang mampu menahan beban jatuhan hingga 200 Joule, serta sol anti-paku dan anti-selip. Ini melindungi kaki dari tertimpa material berat atau tertusuk paku berkarat.</p>
+
+            <div class="read-also-box">
+                <i class="fas fa-hammer"></i>
+                <span>Baca Juga: <a href="blog-renovasi.html">Tips Renovasi Rumah Aman Budget Hemat</a></span>
+            </div>
+
+            <h3 id="body-harness">Full Body Harness</h3>
+            <p>Untuk pekerjaan di ketinggian di atas 1,8 meter, sabuk pengaman pinggang sudah dilarang karena berbahaya bagi tulang belakang saat hentakan jatuh. Wajib menggunakan <em>Full Body Harness</em> dengan <em>double lanyard</em> agar pekerja selalu terikat (100% tie-off) saat berpindah posisi.</p>
+
+            <div class="blockquote-danger">
+                "Kecelakaan tidak terjadi secara kebetulan. Ia adalah hasil dari serangkaian tindakan tidak aman (Unsafe Act) dan kondisi tidak aman (Unsafe Condition) yang dibiarkan."
+            </div>
+
+            <h2 id="budaya-safety">3. Membangun Budaya Safety (Safety Culture)</h2>
+            <p>Alat canggih percuma jika manusianya ceroboh. Membangun budaya di mana pekerja berani menegur rekannya yang tidak aman adalah kunci. </p>
+            
+            <h3 id="tbm">Toolbox Meeting (TBM)</h3>
+            <p>Briefing singkat 10-15 menit setiap pagi sebelum mulai bekerja. Di sini supervisor mengingatkan potensi bahaya spesifik hari itu. Misalnya, "Hari ini kita ada pengecoran di lantai 5, hati-hati lubang <em>void</em> lift yang belum ditutup."</p>
+
+            <a href="https://wa.me/6285000000000" class="promo-wa">
+                <img src="https://images.unsplash.com/photo-1581093458791-9a74b6f120f2?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" alt="Training K3 Bersertifikat">
+                <div style="position:absolute; bottom:0; left:0; width:100%; padding:20px; background:rgba(183, 28, 28, 0.8); color:white;">
+                    <h3 style="margin:0;">Butuh Jasa Training & Sertifikasi K3?</h3>
+                    <p style="margin:5px 0 0;">Hubungi Konsultan Kami untuk Penawaran Terbaik! <i class="fas fa-arrow-right"></i></p>
+                </div>
+            </a>
+
+            <h2 id="teknologi">4. Teknologi Masa Depan dalam K3</h2>
+            <p>Konstruksi modern mulai memanfaatkan teknologi untuk safety:</p>
+            <ul>
+                <li><strong>Drone:</strong> Untuk inspeksi area sulit dijangkau tanpa membahayakan nyawa manusia.</li>
+                <li><strong>IoT Sensors:</strong> Sensor pada helm yang mendeteksi kelelahan pekerja atau sensor gas beracun di area terowongan.</li>
+                <li><strong>VR Training:</strong> Simulasi bahaya menggunakan Virtual Reality agar pekerja merasakan "kecelakaan" tanpa risiko nyata, meningkatkan kewaspadaan mereka.</li>
+            </ul>
+
+            <div class="read-also-box">
+                <i class="fas fa-city"></i>
+                <span>Baca Juga: <a href="blog-smartcity.html">Penerapan IoT dalam Smart City Modern</a></span>
+            </div>
+
+            <h2 id="kesimpulan">Kesimpulan</h2>
+            <p>Keselamatan kerja adalah investasi, bukan biaya. Proyek yang aman akan berjalan lebih cepat karena tidak ada penghentian kerja akibat kecelakaan. Bagi pekerja, tidak ada harta yang lebih berharga daripada pulang ke rumah dalam keadaan utuh dan selamat untuk memeluk keluarga tercinta. <em>Safety Yes, Accident No!</em></p>
+        </div>
+
+        <!-- FAQ -->
+        <div class="faq-section">
+            <h3>FAQ Seputar K3 Konstruksi</h3>
+            <div class="faq-item">
+                <div class="faq-q" onclick="this.nextElementSibling.style.display=(this.nextElementSibling.style.display=='block'?'none':'block')">
+                    Apa hukum dasar K3 di Indonesia? <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-a">
+                    Undang-Undang No. 1 Tahun 1970 tentang Keselamatan Kerja adalah landasan utamanya.
+                </div>
+            </div>
+             <div class="faq-item">
+                <div class="faq-q" onclick="this.nextElementSibling.style.display=(this.nextElementSibling.style.display=='block'?'none':'block')">
+                    Siapa yang bertanggung jawab atas K3 di proyek? <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-a">
+                    Tanggung jawab tertinggi ada pada Pimpinan Proyek, namun pelaksanaannya diawasi oleh petugas HSE/Safety Officer, dan menjadi kewajiban setiap individu.
+                </div>
+            </div>
+        </div>
+
+        <!-- Author -->
+        <div class="author-card">
+            <img src="https://images.unsplash.com/photo-1535732759880-bbd5c7265e3f?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" style="width:90px; height:90px; border-radius:50%;">
+            <div>
+                <h4>Ir. Joko Slamet</h4>
+                <p>Safety Manager dengan pengalaman 20 tahun di proyek migas dan gedung bertingkat. Memegang sertifikat Ahli K3 Umum & Konstruksi.</p>
+                <div style="margin-top:10px;">
+                    <a href="#" style="background:#25D366; color:white; padding:5px 15px; border-radius:20px; font-size:0.8rem;"><i class="fab fa-whatsapp"></i> Chat Ahli</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Related Articles -->
+    <section class="related-area">
+        <div class="container">
+            <h3 style="text-align:center; margin-bottom:30px;">Baca Juga Artikel Lainnya</h3>
+            <div class="related-grid">
+                 <div class="r-card">
+                    <img src="https://images.unsplash.com/photo-1590069261209-f8e9b8642343?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="r-img">
+                    <div class="r-body">
+                        <h4>Tren Arsitektur Hijau</h4>
+                        <a href="blog-detail.html" style="color:var(--primary); font-weight:700;">Baca Selengkapnya</a>
+                    </div>
+                </div>
+                 <div class="r-card">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="r-img">
+                    <div class="r-body">
+                        <h4>Masa Depan Smart City</h4>
+                        <a href="blog-smartcity.html" style="color:var(--primary); font-weight:700;">Baca Selengkapnya</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer same as others -->
+    <footer style="background:#fff; border-top:1px solid #eee; padding:50px 0; text-align:center;">
+        <div class="container">&copy; 2026 Construction Masters.</div>
+    </footer>
+
+    <div class="float-nav">
+        <div class="f-btn" onclick="window.scrollTo({top:0, behavior:'smooth'})"><i class="fas fa-arrow-up"></i></div>
+        <a href="https://wa.me/6285000000000" class="f-btn" style="background:#25D366;"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const article = document.querySelector('.article-body');
+            const tocList = document.getElementById('toc-list');
+            const headers = article.querySelectorAll('h2, h3');
+            
+            if(headers.length > 0) {
+                const ul = document.createElement('ul');
+                headers.forEach((header, idx) => {
+                    const id = header.id || 'sec-k3-' + idx;
+                    header.id = id;
+                    const li = document.createElement('li');
+                    const a = document.createElement('a');
+                    a.href = '#' + id;
+                    a.innerText = header.innerText;
+                    if(header.tagName === 'H3') { a.classList.add('toc-h3'); }
+                    li.appendChild(a);
+                    ul.appendChild(li);
+                });
+                tocList.appendChild(ul);
+            }
+        });
+    </script>
+</body>
+</html>

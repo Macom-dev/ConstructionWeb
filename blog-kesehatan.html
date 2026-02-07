@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liburan Tanpa Tumbang: Panduan Lengkap Stamina Traveler - Construction Masters</title>
+    <meta name="description" content="Panduan komprehensif menjaga stamina dan kesehatan saat traveling. Tips nutrisi, olahraga, dan manajemen istirahat agar liburan bebas penyakit.">
+    <meta property="og:title" content="Liburan Tanpa Tumbang: Panduan Lengkap Stamina Traveler">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root { --primary: #1aaeb8; --dark: #2c3e50; --text-grey: #555; --light: #f9f9f9; --white: #ffffff; }
+        html { scroll-behavior: smooth; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: var(--white); color: var(--text-grey); line-height: 1.8; overflow-x: hidden; }
+        h1, h2, h3, h4 { color: var(--dark); font-weight: 700; margin-bottom: 1rem; line-height: 1.4; }
+        h1 { margin-bottom: 1.5rem; font-size: 2.5rem; }
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+        
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; position: relative; }
+        
+        /* Navbar */
+        nav { padding: 20px 0; display: flex; justify-content: space-between; align-items: center; background: #fff; z-index: 100; position:relative; }
+        .logo { font-size: 24px; font-weight: 700; color: var(--primary); text-transform: uppercase; cursor:pointer;}
+        .nav-links { display: flex; gap: 30px; }
+        .nav-links a { font-weight: 600; color: var(--dark); font-size: 15px; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+
+        /* Breadcrumb */
+        .breadcrumb { padding: 15px 0; font-size: 0.9rem; color: #888; background: #f8fbff; margin-bottom: 40px; border-bottom: 1px solid #eee; }
+        .breadcrumb a { color: var(--primary); font-weight: 500; }
+        .breadcrumb span { margin: 0 10px; color: #ccc; }
+
+        /* Article Layout */
+        .article-container { max-width: 850px; margin: 0 auto; }
+        .article-meta { font-size: 0.9rem; color: #999; margin-bottom: 25px; display: flex; gap: 20px; align-items: center; border-bottom: 1px solid #eee; padding-bottom: 20px; }
+        
+        .main-image { width: 100%; height: auto; border-radius: 12px; margin-bottom: 10px; display: block; }
+        .image-desc { text-align: center; font-size: 0.85rem; color: #888; margin-bottom: 40px; font-style: italic; display: block; }
+        
+        /* Auto TOC */
+        .toc-box { background: #f4f8fb; padding: 30px; border-radius: 12px; margin-bottom: 50px; border-left: 5px solid var(--primary); }
+        .toc-header { font-weight: 700; font-size: 1.2rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; color: var(--dark); }
+        .toc-content { margin-top: 20px; display: block; } 
+        .toc-content ul { list-style: none; margin: 0; padding: 0; }
+        .toc-content li { margin-bottom: 10px; }
+        .toc-content a { color: #444; font-size: 1rem; text-decoration: none; border-bottom: 1px dashed #ddd; transition:0.2s; }
+        .toc-content a:hover { color: var(--primary); border-bottom-color: var(--primary); }
+        .toc-h3 { margin-left: 25px; font-size: 0.95rem; }
+        .toc-h3::before { content: "•"; color: var(--primary); margin-right: 8px; }
+
+        /* Typography */
+        .article-body { font-family: 'Lora', serif; font-size: 1.15rem; color: #2c3e50; }
+        .article-body p { margin-bottom: 1.8rem; text-align: justify; line-height: 1.9; }
+        .article-body h2 { font-family: 'Poppins', sans-serif; font-size: 1.8rem; margin-top: 3.5rem; padding-bottom: 10px; border-bottom: 2px solid #eee; }
+        .article-body h3 { font-family: 'Poppins', sans-serif; font-size: 1.4rem; margin-top: 2.5rem; }
+
+        /* Components */
+        .blockquote-custom { background: #fff; border-left: 5px solid var(--primary); padding: 25px 30px; margin: 40px 0; font-style: italic; color: #555; box-shadow: 0 5px 20px rgba(0,0,0,0.05); font-size: 1.2rem; border-radius: 0 10px 10px 0; }
+        
+        .promo-wa { margin: 50px 0; position: relative; border-radius: 15px; overflow: hidden; display: block; border: 1px solid #eee; }
+        .promo-wa img { width: 100%; display: block; transition: 0.3s; }
+        .promo-wa:hover img { transform: scale(1.02); }
+        
+        .read-also-box { background: #fff8e1; border-left: 4px solid #ffc107; padding: 15px 20px; margin: 30px 0; font-family: 'Poppins', sans-serif; font-size: 0.95rem; border-radius: 4px; display: flex; align-items: center; gap: 10px; }
+        .read-also-box i { color: #ffc107; }
+        .read-also-box a { font-weight: 700; color: #d39e00; text-decoration: underline; }
+
+        .support-img { width: 100%; border-radius: 10px; margin: 30px 0 10px; }
+        
+        /* FAQ */
+        .faq-section { background: #fff; padding: 40px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.05); margin-top: 60px; }
+        .faq-item { border-bottom: 1px solid #eee; padding-bottom: 15px; margin-bottom: 15px; }
+        .faq-q { font-weight: 700; cursor: pointer; display: flex; justify-content: space-between; color: var(--dark); font-size: 1.1rem; }
+        .faq-a { display: none; margin-top: 15px; color: #666; }
+        .faq-a.active { display: block; }
+
+        /* Author */
+        .author-card { background: #f0f7ff; padding: 30px; border-radius: 15px; display: flex; gap: 20px; align-items: center; margin-top: 60px; }
+        .author-thumb { width: 90px; height: 90px; border-radius: 50%; object-fit: cover; border: 3px solid #fff; }
+
+        /* Share */
+        .share-box { margin-top: 30px; border-top: 1px solid #eee; padding-top: 20px; }
+        .share-btn { display: inline-flex; align-items: center; gap: 10px; padding: 10px 20px; border-radius: 30px; color: white; font-weight: 500; font-size: 0.9rem; margin-right: 10px; }
+        .bg-wa { background: #25D366; } .bg-fb { background: #1877F2; } .bg-tw { background: #1DA1F2; }
+
+        /* Related */
+        .related-area { background: #fafafa; padding: 80px 0; margin-top: 80px; }
+        .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .r-card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition:0.3s; }
+        .r-card:hover { transform: translateY(-5px); }
+        .r-img { width: 100%; height: 220px; object-fit: cover; }
+        .r-body { padding: 25px; }
+        .r-btn { color: var(--primary); font-weight: 600; margin-top: 15px; display: inline-block; }
+
+        /* Floating */
+        .float-nav { position: fixed; bottom: 30px; right: 30px; z-index: 999; display: flex; flex-direction: column; gap: 15px; }
+        .f-btn { width: 50px; height: 50px; background: var(--primary); color: white; border-radius: 50%; display: flex; justify-content: center; align-items: center; box-shadow: 0 5px 15px rgba(0,0,0,0.2); cursor: pointer; transition: 0.3s; opacity: 0.9; }
+        .f-btn:hover { transform: scale(1.1); opacity: 1; }
+        .f-wa { background: #25D366; }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 1.8rem; }
+            .nav-links { display: none; } /* Mobile Menu Simplified */
+            .article-body { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="container">
+        <nav>
+            <div class="logo" onclick="window.location.href='index.html'">CONSTRUCTION</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="explore.html">Explore</a>
+                <a href="services.html">Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="blog.html" class="active">Blog</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a> <span>/</span> <a href="blog.html">Blog</a> <span>/</span> Liburan Tanpa Tumbang
+        </div>
+    </div>
+
+    <div class="container article-container">
+        <!-- Header -->
+        <h1>Liburan Tanpa Tumbang: Panduan Lengkap Stamina Traveler agar Tetap Bugar</h1>
+        <div class="article-meta">
+            <span><i class="far fa-user"></i> dr. Sari Widyastuti</span>
+            <span><i class="far fa-calendar-alt"></i> 05 Februari 2026</span>
+            <span><i class="far fa-clock"></i> 10 Menit Baca</span>
+        </div>
+
+        <!-- Main Image -->
+        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Traveler wanita menikmati pemandangan gunung dengan bugar" class="main-image">
+        <span class="image-desc">Menjaga kondisi fisik prima memungkinkan Anda menikmati setiap momen perjalanan tanpa hambatan kesehatan.</span>
+
+        <!-- Auto TOC -->
+        <div class="toc-box">
+            <div class="toc-header" onclick="toggleToc()">
+                Daftar Isi Panduan <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="toc-content" id="toc-list">
+                <!-- Javascript will inject list here -->
+            </div>
+        </div>
+
+        <!-- Content Body -->
+        <div class="article-body">
+            <p>Liburan adalah momen yang paling ditunggu-tunggu. Setelah berbulan-bulan tenggelam dalam rutinitas pekerjaan yang melelahkan atau tugas kuliah yang menumpuk, akhirnya tiket perjalanan sudah di tangan. Bayangan akan pantai yang indah, pegunungan yang sejuk, atau hiruk-pikuk kota metropolitan yang baru sudah menari-nari di pelupuk mata. Namun, tidak jarang cerita indah ini berubah menjadi mimpi buruk ketika tubuh tiba-tiba "tumbang" di tengah perjalanan. Flu berat, gangguan pencernaan, hingga kelelahan ekstrem seringkali menjadi tamu tak diundang yang merusak agenda liburan.</p>
+            
+            <p>Faktanya, perjalanan wisata—terutama ke destinasi yang jauh atau dengan iklim berbeda—memberikan tekanan fisiologis yang nyata pada tubuh kita. Perubahan zona waktu (jet lag), pola makan yang tidak teratur, paparan bakteri asing, hingga aktivitas fisik yang jauh lebih intens dari biasanya, semuanya menguras stamina. Artikel ini akan mengupas tuntas strategi medis dan praktis untuk memastikan Anda tetap bugar dari hari pertama keberangkatan hingga kembali ke rumah.</p>
+
+            <h2 id="persiapan">1. Persiapan Fisik Pra-Keberangkatan: Fondasi Utama</h2>
+            <p>Banyak traveler melakukan kesalahan fatal dengan memforsir diri menyelesaikan pekerjaan tepat sebelum hari keberangkatan, lalu berangkat dalam kondisi kurang tidur. Ini adalah resep utama penurunan sistem imun. Persiapan fisik seharusnya dimulai setidaknya satu minggu sebelum hari-H.</p>
+
+            <h3 id="imun">Boosting Sistem Imun</h3>
+            <p>Mulailah mengonsumsi suplemen Vitamin C dan Zinc 3-5 hari sebelum berangkat. Riset menunjukkan bahwa Zinc efektif memperkuat lapisan mukosa di tenggorokan dan hidung, yang merupakan pintu masuk utama virus saat Anda berada di tempat umum seperti bandara atau stasiun kereta.</p>
+
+            <h3 id="olahraga">Kondisioning Otot</h3>
+            <p>Jika agenda liburan Anda melibatkan banyak jalan kaki, hiking, atau aktivitas fisik lainnya, mulailah "memanaskan" otot kaki Anda. Rutin berjalan kaki cepat selama 30 menit setiap hari seminggu sebelum berangkat akan sangat membantu mencegah kram atau nyeri otot (DOMS) di hari pertama liburan.</p>
+
+            <div class="read-also-box">
+                <i class="fas fa-lightbulb"></i>
+                <span>Baca Juga: <a href="blog-wisata.html">10 Destinasi Wisata Lamongan untuk Healing Maksimal</a></span>
+            </div>
+
+            <h2 id="selama-perjalanan">2. Strategi Nutrisi dan Hidrasi di Perjalanan</h2>
+            <p>Tantangan terbesar saat traveling adalah makanan. Kita cenderung ingin mencoba segala kuliner lokal, seringkali melupakan kebersihan atau toleransi perut sendiri. Prinsip utamanya adalah: <em>"Boil it, cook it, peel it, or forget it"</em> (Rebus, masak, kupas, atau lupakan), terutama jika Anda berkunjung ke negara berkembang.</p>
+
+            <div class="blockquote-custom">
+                "Dehidrasi adalah penyebab nomor satu kelelahan (fatigue) dan sakit kepala saat traveling, bukan kurang tidur."
+            </div>
+
+            <h3 id="air-minum">Manajemen Air Minum</h3>
+            <p>Selalu bawa botol minum sendiri (tumbler). Di pesawat, kelembapan udara sangat rendah (di bawah 20%), yang mempercepat dehidrasi. Hindari alkohol dan kopi berlebihan saat penerbangan karena keduanya bersifat diuretik (membuat sering buang air kecil) yang justru memperparah dehidrasi. Targetkan minum minimal 250ml air setiap jam selama penerbangan.</p>
+
+            <h3 id="pola-makan">Pola Makan Seimbang</h3>
+            <p>Boleh saja wisata kuliner, tapi imbangi dengan asupan serat. Sembelit atau konstipasi adalah masalah umum traveler (disebut <em>traveler's constipation</em>) karena kurang serat dan kurang gerak di kendaraan. Luangkan waktu mampir ke minimarket lokal untuk membeli buah pisang, yogurt, atau roti gandum sebagai bekal sarapan atau camilan sehat.</p>
+
+            <!-- Promo WA -->
+            <a href="https://wa.me/6285000000000" target="_blank" class="promo-wa">
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" alt="Layanan Kesehatan Travel Clinic">
+                <div style="position:absolute; bottom:0; left:0; width:100%; padding:20px; background:linear-gradient(to top, rgba(0,0,0,0.8), transparent); color:white;">
+                    <h3 style="margin:0; font-size:1.3rem;">Butuh Konsultasi Vaksin Travel?</h3>
+                    <p style="margin:5px 0 0;">Hubungi Klinik Kami via WhatsApp Sekarang! <i class="fab fa-whatsapp"></i></p>
+                </div>
+            </a>
+
+            <h2 id="istirahat">3. Seni Beristirahat yang Berkualitas</h2>
+            <p>Tidur berkualitas bukan berarti tidur lama. Saat traveling, ritme sirkadian tubuh bisa kacau. Gunakan masker mata (eye mask) dan penutup telinga (earplugs) untuk menciptakan lingkungan tidur yang kondusif di mana pun Anda berada, baik itu di hostel yang berisik maupun di kursi kereta.</p>
+
+            <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="Istirahat cukup di hotel yang nyaman" class="support-img">
+            <span class="image-desc">Kualitas tidur yang baik mempercepat regenerasi sel otot setelah seharian beraktivitas.</span>
+
+            <h3 id="power-nap">Manfaat Power Nap</h3>
+            <p>Jika jadwal sangat padat, manfaatkan teknik <em>power nap</em> (tidur siang singkat) selama 20 menit di sela-sela aktivitas. Durasi ini cukup untuk me-refresh otak tanpa membuat Anda pening (sleep inertia). Waktu terbaik adalah antara jam 1 hingga 3 siang.</p>
+
+            <h2 id="first-aid">4. Kotak P3K Pribadi: Wajib Ada!</h2>
+            <p>Jangan mengandalkan apotek di lokasi tujuan, terutama jika bahasanya berbeda. Siapkan <em>pouch</em> kecil berisi obat-obatan esensial:</p>
+            <ul>
+                <li><strong>Analgesik:</strong> Paracetamol atau Ibuprofen untuk demam dan nyeri.</li>
+                <li><strong>Antihistamin:</strong> Untuk alergi makanan atau gigitan serangga.</li>
+                <li><strong>Obat Pencernaan:</strong> Oralit, karbon aktif (norit), dan obat antidiare.</li>
+                <li><strong>Plester & Antiseptik:</strong> Untuk luka lecet akibat sepatu baru atau terjatuh.</li>
+            </ul>
+
+            <div class="read-also-box">
+                <i class="fas fa-hammer"></i>
+                <span>Baca Juga: <a href="blog-safety.html">Standar Keamanan dan K3 yang Wajib Diketahui</a></span>
+            </div>
+
+            <h2 id="kesimpulan">Kesimpulan</h2>
+            <p>Menjaga kesehatan saat liburan bukanlah tentang membatasi kesenangan, melainkan memastikan kesenangan itu bisa berlangsung lama. Dengan persiapan yang matang, hidrasi yang cukup, dan mendengarkan sinyal tubuh untuk beristirahat, Anda bisa pulang dengan galeri foto yang penuh kenangan indah, bukan tumpukan resep dokter. Ingat, destinasi wisata akan selalu ada di sana, tapi tubuh Anda hanya satu. Jagalah dengan baik.</p>
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="faq-section">
+            <h3 style="margin-bottom:20px;">Frequently Asked Questions (FAQ)</h3>
+            
+            <div class="faq-item">
+                <div class="faq-q" onclick="toggleFaq(this)">
+                    Apa vitamin terbaik untuk dibawa traveling? <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-a">
+                    Kombinasi Vitamin C (500mg-1000mg) dan Vitamin D3 sangat disarankan. Vitamin C menjaga imun harian, sementara Vitamin D3 mendukung fungsi otot dan tulang, terutama jika Anda jarang terkena matahari di negara tujuan musim dingin.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-q" onclick="toggleFaq(this)">
+                    Bagaimana mengatasi Jet Lag dengan cepat? <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-a">
+                    Segera sesuaikan jam makan dan tidur dengan waktu lokal begitu mendarat. Paparan sinar matahari pagi di lokasi tujuan membantu mereset jam biologis tubuh lebih cepat. Hindari tidur siang lebih dari 30 menit.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-q" onclick="toggleFaq(this)">
+                    Apakah boleh minum air keran di luar negeri? <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-a">
+                    Tergantung negaranya. Di sebagian besar negara Eropa Barat, Jepang, dan Singapura, air keran aman (potable). Namun, di Asia Tenggara, Amerika Selatan, dan sebagian Afrika, sangat disarankan minum air kemasan tersegel untuk menghindari diare.
+                </div>
+            </div>
+        </div>
+
+        <!-- Share & Author -->
+        <div class="author-card">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="dr. Sari Widyastuti" class="author-thumb">
+            <div>
+                <h4>Ditulis oleh: dr. Sari Widyastuti</h4>
+                <p style="font-size:0.9rem; color:#666; margin-bottom:10px;">Praktisi kesehatan travel dan dokter umum dengan pengalaman 10 tahun menangani kesehatan wisatawan.</p>
+                <div class="share-box" style="border:none; margin:0; padding:0;">
+                    <a href="#" class="share-btn bg-wa"><i class="fab fa-whatsapp"></i> Share</a>
+                    <a href="#" class="share-btn bg-fb"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="share-btn bg-tw"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Related Articles -->
+    <section class="related-area">
+        <div class="container">
+            <h3 style="margin-bottom:30px; text-align:center;">Artikel Menarik Lainnya</h3>
+            <div class="related-grid">
+                
+                <!-- Related 1 -->
+                <div class="r-card">
+                    <img src="img/wisata.jpeg" alt="Wisata Lamongan" class="r-img">
+                    <div class="r-body">
+                        <h4>10 Wisata Lamongan Paling Hits</h4>
+                        <p style="font-size:0.9rem; color:#666;">Daftar destinasi wajib kunjung di Lamongan, mulai dari WBL hingga wisata religi Sunan Drajat.</p>
+                        <a href="blog-wisata.html" class="r-btn">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Related 2 -->
+                <div class="r-card">
+                    <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Safety First" class="r-img">
+                    <div class="r-body">
+                        <h4>Keamanan Kerja Proyek (K3)</h4>
+                        <p style="font-size:0.9rem; color:#666;">Mengapa helm proyek itu vital? Simak standar keselamatan kerja yang menyelamatkan nyawa.</p>
+                        <a href="blog-safety.html" class="r-btn">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background:#fff; border-top:1px solid #eee; padding:50px 0; text-align:center;">
+        <div class="container">
+            <p style="color:#888;">&copy; 2026 Construction Masters. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="float-nav">
+        <div class="f-btn" onclick="window.scrollTo({top:0, behavior:'smooth'})"><i class="fas fa-arrow-up"></i></div>
+        <a href="https://wa.me/6285000000000" target="_blank" class="f-btn f-wa"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Auto TOC Generator
+        document.addEventListener('DOMContentLoaded', function() {
+            const article = document.querySelector('.article-body');
+            const tocContainer = document.getElementById('toc-list');
+            const headers = article.querySelectorAll('h2, h3');
+            
+            if (headers.length > 0) {
+                const ul = document.createElement('ul');
+                headers.forEach((header, index) => {
+                    // Create ID if not exists
+                    if (!header.id) {
+                        header.id = 'section-' + index;
+                    }
+                    
+                    const li = document.createElement('li');
+                    const a = document.createElement('a');
+                    a.href = '#' + header.id;
+                    a.textContent = header.innerText;
+                    
+                    if (header.tagName === 'H3') {
+                        a.classList.add('toc-h3');
+                    }
+                    
+                    li.appendChild(a);
+                    ul.appendChild(li);
+                });
+                tocContainer.appendChild(ul);
+            }
+        });
+
+        function toggleToc() {
+            const content = document.getElementById('toc-list');
+            if (content.style.display === "none") {
+                content.style.display = "block";
+            } else {
+                content.style.display = "none";
+            }
+        }
+
+        function toggleFaq(el) {
+            const answer = el.nextElementSibling;
+            answer.classList.toggle('active');
+            const icon = el.querySelector('i');
+            if (answer.classList.contains('active')) {
+                icon.classList.remove('fa-chevron-down');
+                icon.classList.add('fa-chevron-up');
+            } else {
+                icon.classList.remove('fa-chevron-up');
+                icon.classList.add('fa-chevron-down');
+            }
+        }
+    </script>
+</body>
+</html>
